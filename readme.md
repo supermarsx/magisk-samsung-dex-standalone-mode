@@ -261,6 +261,9 @@ bash scripts/check-version.sh
 
 Thanks to [Awesome Android Root](https://github.com/awesome-android-root/awesome-android-root/blob/main/docs/apps-and-modules/system.md#one-ui-samsung) for listing Samsung DeX Standalone Mode in its One UI section.
 
+Thanks to [Magisk Hub](https://magisk.yssn.tech/modules/magisk-samsung-dex-standalone-mode/) for listing the module and putting together a dedicated guide.
+
+
 ## License
 
 MIT License — see [license.md](license.md)
