@@ -30,6 +30,7 @@ Magisk module to systemlessly enable Samsung DeX standalone mode by patching `fl
   - [Testing](#testing)
   - [Release Workflow](#release-workflow)
 - [Changelog](#changelog)
+- [Acknowledgments](#acknowledgments)
 - [License](#license)
 
 ## Requirements
@@ -255,6 +256,10 @@ bash scripts/check-version.sh
 
 ### 2024.1
 - Initial release
+
+## Acknowledgments
+
+Thanks to [Awesome Android Root](https://github.com/awesome-android-root/awesome-android-root/blob/main/docs/apps-and-modules/system.md#one-ui-samsung) for listing Samsung DeX Standalone Mode in its One UI section.
 
 ## License
 
