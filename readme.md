@@ -267,6 +267,8 @@ Thanks to [ShizuSU-Modules](https://github.com/qianyumeng0228/ShizuSU-Modules/bl
 
 Thanks to [YomiHub](https://github.com/YomiHub-Project/YomiHub-Project/blob/23bcc11b462aaa864366409706eae46cf6ef9404/overlay/lib/yomihub/about/github_projects.dart#L803-L805) for including Samsung DeX Standalone Mode in its project list.
 
+Thanks to [RootAtlas](https://github.com/stupidgiraffe/rootatlas/blob/b0a553e1899253b6d8c983cd5bc0181d8a463774/federation-provenance.json#L1477) for including the DeX module in its index.
+
 
 ## License
 
