@@ -265,6 +265,8 @@ Thanks to [Magisk Hub](https://magisk.yssn.tech/modules/magisk-samsung-dex-stand
 
 Thanks to [ShizuSU-Modules](https://github.com/qianyumeng0228/ShizuSU-Modules/blob/main/modules/magisk-samsung-dex-standalone-mode/track.json) for including the DeX module in its catalog.
 
+Thanks to [YomiHub](https://github.com/YomiHub-Project/YomiHub-Project/blob/23bcc11b462aaa864366409706eae46cf6ef9404/overlay/lib/yomihub/about/github_projects.dart#L803-L805) for including Samsung DeX Standalone Mode in its project list.
+
 
 ## License
 
