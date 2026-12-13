@@ -263,6 +263,8 @@ Thanks to [Awesome Android Root](https://github.com/awesome-android-root/awesome
 
 Thanks to [Magisk Hub](https://magisk.yssn.tech/modules/magisk-samsung-dex-standalone-mode/) for listing the module and putting together a dedicated guide.
 
+Thanks to [ShizuSU-Modules](https://github.com/qianyumeng0228/ShizuSU-Modules/blob/main/modules/magisk-samsung-dex-standalone-mode/track.json) for including the DeX module in its catalog.
+
 
 ## License
 
