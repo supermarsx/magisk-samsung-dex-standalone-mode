@@ -14,6 +14,8 @@ abort() {
 }
 chcon() { true; }
 set_perm_recursive() { true; }
+# Mock called by the sourced unmount code.
+# shellcheck disable=SC2329
 umount() {
 	return "${UMOUNT_RC:-0}"
 }
@@ -62,6 +64,8 @@ floating_feature_xml_patched_fullpath="$module_path/$module_name/$floating_featu
 mkdir -p "$(dirname "$floating_feature_xml_patched_fullpath")"
 touch "$floating_feature_xml_fullpath"
 
+# Called indirectly by assert_return.
+# shellcheck disable=SC2329
 install_process_wrapper() {
 	(
 		set -e
@@ -69,6 +73,8 @@ install_process_wrapper() {
 	)
 }
 
+# Called indirectly by assert_return.
+# shellcheck disable=SC2329
 post_fs_process_wrapper() {
 	module_dir="$module_path/$module_name/"
 	logfile="/tmp/test.log"
@@ -87,6 +93,8 @@ post_fs_process_wrapper() {
 
 failure=0
 
+# Invoked as a test helper; it dispatches the command under test.
+# shellcheck disable=SC2329
 assert_return() {
 	expected=$1
 	shift
@@ -207,7 +215,8 @@ else
 	failure=1
 fi
 
-# Override file_set_property to handle slashes for warning test
+# Handle slashes in the warning test; called by sourced module_set_status.
+# shellcheck disable=SC2329
 file_set_property() {
 	sed -i -E "s|$2=.*$|$2=$3|" "$1"
 }

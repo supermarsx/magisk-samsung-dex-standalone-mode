@@ -8,17 +8,17 @@
 set -euo pipefail
 
 # Test utilities
-TMPDIR=""
+TEST_WORKDIR=""
 failure=0
 
 setup() {
-	TMPDIR=$(mktemp -d)
-	cd "$TMPDIR"
+	TEST_WORKDIR=$(mktemp -d)
+	cd "$TEST_WORKDIR"
 }
 
 teardown() {
 	cd /
-	rm -rf "$TMPDIR"
+	rm -rf "$TEST_WORKDIR"
 }
 
 pass() {
@@ -40,18 +40,6 @@ assert_file_contains() {
 		fail "$msg - pattern '$pattern' not found in $file"
 		echo "File contents:"
 		cat "$file"
-	fi
-}
-
-# shellcheck disable=SC2317
-assert_file_not_contains() {
-	local file=$1
-	local pattern=$2
-	local msg=$3
-	if ! grep -q "$pattern" "$file"; then
-		pass "$msg"
-	else
-		fail "$msg - pattern '$pattern' unexpectedly found in $file"
 	fi
 }
 
