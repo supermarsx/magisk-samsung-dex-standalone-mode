@@ -12,12 +12,13 @@ Magisk module to systemlessly enable Samsung DeX standalone mode by patching `fl
 [![GitHub Watchers](https://img.shields.io/github/watchers/supermarsx/magisk-samsung-dex-standalone-mode?style=flat-square&label=Watchers)](#)
 [![GitHub repo size](https://img.shields.io/github/repo-size/supermarsx/magisk-samsung-dex-standalone-mode?style=flat-square&label=Repo%20Size)](#)
 [![CI](https://img.shields.io/github/actions/workflow/status/supermarsx/magisk-samsung-dex-standalone-mode/ci.yml?style=flat-square&label=CI)](https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/actions/workflows/ci.yml)
-[![GitHub Downloads](https://img.shields.io/github/downloads/supermarsx/magisk-samsung-dex-standalone-mode/total.svg?style=flat-square&label=Downloads)](https://codeload.github.com/supermarsx/magisk-samsung-dex-standalone-mode/zip/refs/heads/main)
+[![GitHub Downloads](https://img.shields.io/github/downloads/supermarsx/magisk-samsung-dex-standalone-mode/total.svg?style=flat-square&label=Release%20downloads)](https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases)
 [![GitHub Issues or Pull Requests](https://img.shields.io/github/issues/supermarsx/magisk-samsung-dex-standalone-mode?style=flat-square&label=Issues)](#)
 
-[**[Download latest release]**](https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/latest/download/magisk-samsung-dex-standalone-mode.zip)
+[![Download latest module ZIP](https://img.shields.io/badge/Download-latest%20module-1f6feb?style=for-the-badge)](https://github.com/supermarsx/magisk-samsung-dex-standalone-mode/releases/latest/download/magisk-samsung-dex-standalone-mode.zip)
+[![Download repository ZIP](https://img.shields.io/badge/Download-repository%20ZIP-57606a?style=for-the-badge)](https://codeload.github.com/supermarsx/magisk-samsung-dex-standalone-mode/zip/refs/heads/main)
 
-[[Download repository]](https://codeload.github.com/supermarsx/magisk-samsung-dex-standalone-mode/zip/refs/heads/main)
+Use the **module ZIP** to install. The **repository ZIP** contains the source and does not count towards release downloads.
 
 ## Table of Contents
 
